@@ -15,7 +15,7 @@
     klot: { namn: "klotet", text: "Klotet har inga hörn och kan rulla åt alla håll." },
     kub: { namn: "kuben", text: "Kuben har sex lika stora fyrkantiga sidor." },
     ratblock: { namn: "rätblocket", text: "Rätblocket har sex sidor, men alla är inte lika stora." },
-    cylinder: { namn: "cylindern", text: "Cylindern har två runda ändar och kan både rulla och stå still." },
+    cylinder: { namn: "cylindern", text: "Cylindern har två runda ändar. Den kan rulla, och den kan stå på en av ändarna." },
     kon: { namn: "konen", text: "Konen har en spets och en rund bas." }
   };
 
@@ -39,7 +39,7 @@
       { fraga: "Vilken av klossarna är en kub?", ratt: "kub", fel: ["ratblock", "cylinder"] },
       { fraga: "Vilken av klossarna är en kon?", ratt: "kon", fel: ["cylinder", "klot"] },
       { fraga: "Vilken kloss har sex sidor, men inte alla sidor lika stora?", ratt: "ratblock", fel: ["kub", "cylinder"] },
-      { fraga: "Vilken kloss kan både rulla och stå still?", ratt: "cylinder", fel: ["klot", "ratblock"] },
+      { fraga: "Vilken kloss kan både rulla och stå på en platt sida?", ratt: "cylinder", fel: ["klot", "ratblock"] },
       { fraga: "Vilken kloss har både en spets och en rund bas?", ratt: "kon", fel: ["cylinder", "kub"] }
     ]
   };
